@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad · Winghaven Creator HQ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav><a href="./">Inicio</a><a href="privacy.html">Política de privacidad</a></nav>
+  <h1>Política de privacidad</h1>
+  <p class="muted">Última actualización: 12 de diciembre de 2026</p>
+
+  <p>Winghaven Creator HQ («la aplicación») es una herramienta privada de uso personal. Su único usuario es su propietario,
+     que la utiliza para analizar sus propios canales de YouTube. No hay registro público ni otros usuarios.</p>
+
+  <h2>Datos de Google a los que accede</h2>
+  <p>Con la autorización expresa del propietario, la aplicación accede en <strong>modo de solo lectura</strong> a:</p>
+  <ul>
+    <li>La dirección de correo y el identificador de la cuenta de Google, para saber qué cuenta se ha conectado.</li>
+    <li>Datos de los canales de YouTube del propietario y de sus vídeos (títulos, fechas, duración, contadores públicos), mediante la YouTube Data API.</li>
+    <li>Estadísticas de esos canales (visualizaciones, tiempo de visualización, suscriptores, impresiones, CTR) e ingresos estimados, mediante YouTube Analytics API y YouTube Reporting API.</li>
+  </ul>
+  <p>La aplicación no publica, modifica ni elimina ningún contenido de YouTube ni de la cuenta de Google.</p>
+
+  <h2>Para qué se usan</h2>
+  <p>Exclusivamente para mostrar al propietario las estadísticas de sus propios canales dentro de la aplicación.
+     Los datos no se venden, no se ceden a terceros, no se usan con fines publicitarios y no se utilizan para entrenar modelos de inteligencia artificial.</p>
+
+  <h2>Almacenamiento y seguridad</h2>
+  <ul>
+    <li>Los datos se guardan en una base de datos privada (Supabase, región de la Unión Europea) accesible solo con la cuenta del propietario.</li>
+    <li>Los tokens de acceso de Google se almacenan cifrados (AES-256-GCM) y nunca se envían al navegador.</li>
+    <li>Las conexiones se realizan siempre de forma cifrada (HTTPS).</li>
+  </ul>
+
+  <h2>Conservación y eliminación</h2>
+  <p>Los datos se conservan mientras el propietario use la aplicación. Al desconectar una cuenta desde la aplicación, se revoca el permiso
+     en Google y se eliminan sus tokens. El acceso también puede retirarse en cualquier momento desde
+     <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+  <h2>Uso limitado</h2>
+  <p>El uso y la transferencia a cualquier otra aplicación de la información recibida de las API de Google se ajustan a la
+     <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>,
+     incluidos los requisitos de uso limitado. El uso de las API de YouTube está sujeto a las
+     <a href="https://www.youtube.com/t/terms">Condiciones del servicio de YouTube</a> y a la
+     <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
+
+  <h2>Contacto</h2>
+  <p>Para cualquier consulta sobre esta política: <a href="mailto:winghavenistheman@gmail.com">winghavenistheman@gmail.com</a>.</p>
+</main>
+</body>
+</html>
